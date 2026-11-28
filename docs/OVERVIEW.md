@@ -1,8 +1,8 @@
-# HireRight: overview
+# AptHire: overview
 
 **Problem.** Our school's hiring varies by manager: different questions, no shared definition of a strong hire, skipped reference checks, and decisions nobody can explain later. The Chairman wants one standard for every hire, teaching or non-teaching.
 
-**What I built.** HireRight is a web app that walks any hiring manager through the A Method (Scorecard, Source, Select, Sell), with AI doing the drafting and humans making every decision.
+**What I built.** AptHire is a web app that walks any hiring manager through the A Method (Scorecard, Source, Select, Sell), with AI doing the drafting and humans making every decision.
 
 1. **Scorecard:** the manager enters a role; AI drafts a mission, measurable outcomes and observable competencies, which the manager edits and approves. This scorecard becomes the single standard for the whole hire.
 2. **Source:** AI writes the job post, a referral message and sourcing channels from the scorecard.

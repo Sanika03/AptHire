@@ -1,4 +1,4 @@
-# HireRight
+# AptHire
 
 AI-assisted hiring workflow for a K-12 school, built on *Who: The A Method for Hiring* (Scorecard, Source, Select, Sell).
 Stack: Next.js 15 (App Router), TypeScript, Tailwind, Supabase Postgres, Gemini (or Groq) LLM.
