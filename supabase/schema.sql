@@ -1,6 +1,3 @@
--- HireRight schema. Run once in Supabase: SQL Editor -> New query -> paste -> Run.
--- Safe to re-run.
-
 create extension if not exists "pgcrypto";
 
 create table if not exists roles (
@@ -35,7 +32,6 @@ create table if not exists candidates (
 );
 create index if not exists candidates_role_id_idx on candidates(role_id);
 
--- Audit trail: makes every hiring decision traceable after the fact.
 create table if not exists events (
   id           uuid primary key default gen_random_uuid(),
   role_id      uuid references roles(id) on delete cascade,
@@ -46,8 +42,6 @@ create table if not exists events (
 );
 create index if not exists events_created_at_idx on events(created_at desc);
 
--- All access goes through server-side API routes using the service-role key.
--- Enabling RLS with no policies blocks any direct access with the public anon key.
 alter table roles      enable row level security;
 alter table candidates enable row level security;
 alter table events     enable row level security;

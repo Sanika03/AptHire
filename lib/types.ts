@@ -52,7 +52,6 @@ export type Candidate = {
   motivations: string;
   interview: Interview | null;
   notes: string;
-  /** keys: o0,o1.. for outcomes, c0,c1.. for competencies. Values 1-5 */
   ratings: Record<string, number>;
   referenceQs: string[] | null;
   referenceNotes: string;

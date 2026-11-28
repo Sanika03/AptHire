@@ -31,7 +31,6 @@ export const toRole = (r: RoleRow): Role => ({
   createdAt: r.created_at,
 });
 
-/** camelCase patch -> snake_case columns (only keys present). */
 function toRow(p: Partial<Role>) {
   const row: Record<string, unknown> = {};
   for (const k of ["title", "category", "department", "mission", "outcomes", "competencies", "approved", "source", "comparison"] as const) {
